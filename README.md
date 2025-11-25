@@ -68,7 +68,7 @@ Additionally, the user should be displayed a message along the lines of "The con
 
 The user should be able to apply their news preferences via the "Preferences" tab. This tab should display [switches](https://reactnative.dev/docs/switch) (**on:** opt in, **off:** opt out) for each of the unique tags. You may **NOT** hardcode the list of unique tags; instead, you must iterate over all of the tags of the story summaries to create this list.
 
-By default, the user should opt in to all content. However, the user should be able to toggle their preferences on and off. If the user has a preference toggled off, *any* news story with that tag should *not* be displayed to the user. If the user's preferences are so restrictive that there are no articles to be displayed, a message should be displayed saying so (it is also okay for this message to be displayed while the short summaries are loading).
+By default, the user should opt in to all content. However, the user should be able to toggle their preferences on and off. If the user has a preference toggled off, *any* news story with that tag should *not* be displayed to the user. If the user's preferences are so restrictive that there are no articles to be displayed, a message should be displayed saying so (it is also okay for this message to be displayed while the short summaries are loading). Note that in such cases, the message should appear in the News tab section, rather than an alert in the Preferences Tab. 
 
 I would recommend creating and using a context to store the users preferences.
 
